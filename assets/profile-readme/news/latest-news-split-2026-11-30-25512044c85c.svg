@@ -17,5 +17,5 @@
     <path d="M5 0.5 H49 V19.5 H5 Q0.5 19.5 0.5 15 V5 Q0.5 0.5 5 0.5 Z" fill="#B45309"/>
     <g clip-path="url(#ls-amber)"><g transform="skewX(-18)"><rect class="sheen" x="-20" y="-3" width="13" height="26" fill="url(#ls-gloss)"/></g></g>
     <text x="24.5" y="14.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2" fill="#FFFFFF">latest</text>
-    <text x="75.5" y="14.1" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2" fill="#1F2328">Nov 20</text>
+    <text x="75.5" y="14.1" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2" fill="#1F2328">Nov 30</text>
 </svg>
