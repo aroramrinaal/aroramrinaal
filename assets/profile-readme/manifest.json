@@ -1044,22 +1044,22 @@
     "bytes": 2796
   },
   {
-    "name": "latest-news-leaf-2026-12-07",
-    "file": "news/latest-news-leaf-2026-12-07-134e7b2a167e.svg",
-    "poster": "news/latest-news-leaf-2026-12-07-134e7b2a167e-still.svg",
+    "name": "latest-news-leaf-2026-12-15",
+    "file": "news/latest-news-leaf-2026-12-15-66d32e8b6cf7.svg",
+    "poster": "news/latest-news-leaf-2026-12-15-66d32e8b6cf7-still.svg",
     "width": 28,
     "height": 30,
     "duration": 8000,
-    "bytes": 51106
+    "bytes": 51111
   },
   {
-    "name": "latest-news-split-2026-12-07",
-    "file": "news/latest-news-split-2026-12-07-79c1e5c40c9b.svg",
-    "poster": "news/latest-news-split-2026-12-07-79c1e5c40c9b-still.svg",
-    "width": 95,
+    "name": "latest-news-split-2026-12-15",
+    "file": "news/latest-news-split-2026-12-15-b79508449068.svg",
+    "poster": "news/latest-news-split-2026-12-15-b79508449068-still.svg",
+    "width": 103,
     "height": 20,
     "duration": 8000,
-    "bytes": 1559
+    "bytes": 1563
   },
   {
     "name": "news-colm-badge",
@@ -1069,6 +1069,24 @@
     "height": 28,
     "duration": 8000,
     "bytes": 11825
+  },
+  {
+    "name": "news-token-chip-light",
+    "file": "news/news-token-chip-light-7b256c5f36bd.svg",
+    "poster": "news/news-token-chip-light-7b256c5f36bd-still.svg",
+    "width": 128,
+    "height": 24,
+    "duration": 8000,
+    "bytes": 7514
+  },
+  {
+    "name": "news-token-chip-dark",
+    "file": "news/news-token-chip-dark-9665da483857.svg",
+    "poster": "news/news-token-chip-dark-9665da483857-still.svg",
+    "width": 128,
+    "height": 24,
+    "duration": 8000,
+    "bytes": 7514
   },
   {
     "name": "harness-terminal",
@@ -1160,6 +1178,15 @@
     "height": 44,
     "duration": 0,
     "bytes": 6537
+  },
+  {
+    "name": "news-date-2026-12-15",
+    "file": "news/news-date-2026-12-15-2e07a0eda307.png",
+    "poster": "news/news-date-2026-12-15-2e07a0eda307.png",
+    "width": 81,
+    "height": 22,
+    "duration": 0,
+    "bytes": 3022
   },
   {
     "name": "news-date-2026-12-07",
@@ -1333,33 +1360,33 @@
     "bytes": 2240
   },
   {
-    "name": "last-updated-desktop-2026-12-07",
-    "file": "footer/last-updated-desktop-2026-12-07-29e6002ac1d8.svg",
-    "poster": "footer/last-updated-desktop-2026-12-07-29e6002ac1d8-still.svg",
+    "name": "last-updated-desktop-2026-12-15",
+    "file": "footer/last-updated-desktop-2026-12-15-1714dc3b9600.svg",
+    "poster": "footer/last-updated-desktop-2026-12-15-1714dc3b9600-still.svg",
     "width": 388,
     "height": 130,
     "bytes": 15652
   },
   {
-    "name": "last-updated-tablet-2026-12-07",
-    "file": "footer/last-updated-tablet-2026-12-07-60fb691af001.svg",
-    "poster": "footer/last-updated-tablet-2026-12-07-60fb691af001-still.svg",
+    "name": "last-updated-tablet-2026-12-15",
+    "file": "footer/last-updated-tablet-2026-12-15-623f4c935bd0.svg",
+    "poster": "footer/last-updated-tablet-2026-12-15-623f4c935bd0-still.svg",
     "width": 420,
     "height": 147,
     "bytes": 16796
   },
   {
-    "name": "last-updated-phone-large-2026-12-07",
-    "file": "footer/last-updated-phone-large-2026-12-07-215ffe01858e.svg",
-    "poster": "footer/last-updated-phone-large-2026-12-07-215ffe01858e-still.svg",
+    "name": "last-updated-phone-large-2026-12-15",
+    "file": "footer/last-updated-phone-large-2026-12-15-cba7df00642b.svg",
+    "poster": "footer/last-updated-phone-large-2026-12-15-cba7df00642b-still.svg",
     "width": 312,
     "height": 132,
     "bytes": 16819
   },
   {
-    "name": "last-updated-phone-2026-12-07",
-    "file": "footer/last-updated-phone-2026-12-07-5c3a9cb36f3f.svg",
-    "poster": "footer/last-updated-phone-2026-12-07-5c3a9cb36f3f-still.svg",
+    "name": "last-updated-phone-2026-12-15",
+    "file": "footer/last-updated-phone-2026-12-15-190e33c41118.svg",
+    "poster": "footer/last-updated-phone-2026-12-15-190e33c41118-still.svg",
     "width": 188,
     "height": 92,
     "bytes": 24363
