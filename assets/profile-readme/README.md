@@ -2,11 +2,12 @@
 
 | Folder | Contents |
 | --- | --- |
-| [navigation](navigation/) | Header locations, navigation labels and social links |
+| [navigation](navigation/) | Header float (Doom vs Thanos), unused location art, navigation labels and social links |
 | [biography](biography/) | Biography illustrations, company logos and project nameplates |
 | [projects](projects/) | Project icons, page headings, link labels and the project deck |
 | [news](news/) | News dates, headings and event artwork |
 | [research-notice](research-notice/) | Research invitation pieces for each responsive layout |
+| [research-figure](research-figure/) | Research Interests figure, one animated SVG per responsive layout |
 | [layout](layout/) | Divider and transparent spacing image |
 | [footer](footer/) | Last-updated date stamper, one drawing per layout |
 

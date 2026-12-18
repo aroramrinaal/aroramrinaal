@@ -397,30 +397,30 @@
   },
   {
     "name": "research-notice-narrow-more",
-    "file": "research-notice/research-notice-narrow-more-51b9bed25d10.webp",
-    "poster": "research-notice/research-notice-narrow-more-51b9bed25d10.png",
+    "file": "research-notice/research-notice-narrow-more-fb758c3acfc0.webp",
+    "poster": "research-notice/research-notice-narrow-more-fb758c3acfc0.png",
     "width": 298,
-    "height": 152,
+    "height": 156,
     "duration": 5600,
-    "bytes": 80198
+    "bytes": 80226
   },
   {
     "name": "research-notice-narrow-cv",
-    "file": "research-notice/research-notice-narrow-cv-9db5b09a542e.png",
-    "poster": "research-notice/research-notice-narrow-cv-9db5b09a542e.png",
+    "file": "research-notice/research-notice-narrow-cv-327fbd163c8f.png",
+    "poster": "research-notice/research-notice-narrow-cv-327fbd163c8f.png",
     "width": 298,
-    "height": 46,
+    "height": 53,
     "duration": 0,
-    "bytes": 12651
+    "bytes": 19997
   },
   {
     "name": "research-notice-narrow-email",
-    "file": "research-notice/research-notice-narrow-email-addd8867d10e.png",
-    "poster": "research-notice/research-notice-narrow-email-addd8867d10e.png",
+    "file": "research-notice/research-notice-narrow-email-e6661876c043.png",
+    "poster": "research-notice/research-notice-narrow-email-e6661876c043.png",
     "width": 298,
-    "height": 49,
+    "height": 67,
     "duration": 0,
-    "bytes": 14157
+    "bytes": 26053
   },
   {
     "name": "research-notice-small-head",
@@ -1024,6 +1024,33 @@
     "height": 120,
     "duration": 0,
     "bytes": 36863
+  },
+  {
+    "name": "navigation-doom-thanos-wide",
+    "file": "navigation/navigation-doom-thanos-wide-cfdaaaae0630.gif",
+    "poster": "navigation/navigation-doom-thanos-wide-cfdaaaae0630.png",
+    "width": 192,
+    "height": 108,
+    "duration": 18000,
+    "bytes": 2896238
+  },
+  {
+    "name": "navigation-doom-thanos",
+    "file": "navigation/navigation-doom-thanos-1f285f5ec070.gif",
+    "poster": "navigation/navigation-doom-thanos-1f285f5ec070.png",
+    "width": 122,
+    "height": 94,
+    "duration": 11120,
+    "bytes": 1448044
+  },
+  {
+    "name": "navigation-doom-thanos-mobile",
+    "file": "navigation/navigation-doom-thanos-mobile-bdd9a4d055a0.gif",
+    "poster": "navigation/navigation-doom-thanos-mobile-bdd9a4d055a0.png",
+    "width": 88,
+    "height": 92,
+    "duration": 11120,
+    "bytes": 1366575
   },
   {
     "name": "waving-hand",
